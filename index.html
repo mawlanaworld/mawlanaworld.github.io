@@ -2,6 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>عالم مولانا | أفلام كرتونية قصيرة وحكايات مصرية</title>
 <meta name="description" content="عالم مولانا — أفلام كرتونية قصيرة وحكايات مصرية من قلب الشارع. حلقة جديدة كل يوم.">
@@ -167,11 +168,11 @@ h1{font-family:Amiri,serif;font-size:50px;line-height:1.15;background:linear-gra
 
 const episodes=[
  {platform:'tiktok',label:'تيك توك',emoji:'✨',views:'8,546 مشاهدة',title:'أهلاً بيكم في عالم مولانا!',desc:'أعلى بوست تفاعلاً — جولة سريعة وكاروسيل تعريفي بعالم مولانا وشخصيات الحارة.',url:'https://www.tiktok.com/@mawlanaworld/photo/7721239723703864583'},
- {platform:'youtube',label:'يوتيوب',emoji:'⚽',views:'4,900 مشاهدة',title:'أول مهمة لزياد.. هيقدر؟',desc:'واحدة من أكتر حلقات عالم مولانا انتشاراً! مغامرة سريعة ومشوّقة مع زياد.',url:'https://www.youtube.com/@mawlanaworld/shorts'},
- {platform:'facebook',label:'فيسبوك',emoji:'🚑',views:'971+ مشاهدة',title:'وسّع للإسعاف! (الحلقة 10)',desc:'عربية واحدة قفلت الطريق، وكيارا فتحته بمتر واحد.. تصرف بسيط بس بيفرق!',url:'https://www.facebook.com/mawlanaworld/'},
- {platform:'youtube',label:'يوتيوب',emoji:'👀',views:'1,300 مشاهدة',title:'الحلقة السادسة | الولد اللي شاف حكيم',desc:'اللحظة اللي غيّرت مجرى الحكاية.. ليه زياد بس هو اللي شاف حكيم؟',url:'https://www.youtube.com/@mawlanaworld/shorts'},
+ {platform:'youtube',label:'يوتيوب',emoji:'⚽',views:'4,900 مشاهدة',title:'أول مهمة لزياد.. هيقدر؟',desc:'واحدة من أكتر حلقات عالم مولانا انتشاراً! مغامرة سريعة ومشوّقة مع زياد.',url:'https://www.youtube.com/shorts/UTNd44VQy2E'},
+ {platform:'facebook',label:'فيسبوك',emoji:'🚑',views:'971+ مشاهدة',title:'وسّع للإسعاف! (الحلقة 10)',desc:'عربية واحدة قفلت الطريق، وكيارا فتحته بمتر واحد.. تصرف بسيط بس بيفرق!',url:'https://www.facebook.com/reel/919447507888948'},
+ {platform:'youtube',label:'يوتيوب',emoji:'👀',views:'1,300 مشاهدة',title:'الحلقة السادسة | الولد اللي شاف حكيم',desc:'اللحظة اللي غيّرت مجرى الحكاية.. ليه زياد بس هو اللي شاف حكيم؟',url:'https://www.youtube.com/shorts/ZrKNGisU9-I'},
  {platform:'tiktok',label:'تيك توك',emoji:'🪟',views:'1,176 مشاهدة',title:'الحلقة الثامنة | مين كسر الإزاز؟',desc:'لغز الكرة والإزاز في الحارة والاعتراف بالشجاعة وقت الغلط.',url:'https://www.tiktok.com/@mawlanaworld/video/7721034621831400712'},
- {platform:'youtube',label:'يوتيوب',emoji:'🧹',views:'222 مشاهدة',title:'الحلقة الخامسة | ليلة تنضيف الحارة',desc:'لما أهل الحارة قرروا يتكاتفوا ويبدأوا التغيير من نفسهم.',url:'https://www.youtube.com/@mawlanaworld/shorts'}
+ {platform:'youtube',label:'يوتيوب',emoji:'🧹',views:'222 مشاهدة',title:'الحلقة الخامسة | ليلة تنضيف الحارة',desc:'لما أهل الحارة قرروا يتكاتفوا ويبدأوا التغيير من نفسهم.',url:'https://www.youtube.com/shorts/nEd3pQKz0aU'}
 ];
 const grid=document.getElementById('episodesGrid');
 function renderEps(f='all'){grid.innerHTML=episodes.filter(e=>f==='all'||e.platform===f).map(e=>
@@ -191,7 +192,7 @@ function renderChars(list){
   modal.hidden=false});
 }
 renderChars(FALLBACK_CHARS);
-fetch('characters.json').then(r=>r.json()).then(renderChars).catch(()=>{});
+fetch('characters.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(renderChars).catch(()=>{});
 document.getElementById('closeModal').onclick=()=>modal.hidden=true;
 modal.onclick=e=>{if(e.target===modal)modal.hidden=true};
 const toast=document.getElementById('toast');let tt;
@@ -204,7 +205,7 @@ function rs(){cv.width=innerWidth;cv.height=innerHeight;ps=Array.from({length:Ma
 function anim(){cx.clearRect(0,0,cv.width,cv.height);for(const p of ps){p.y-=p.s;if(p.y<-10){p.y=cv.height+10;p.x=Math.random()*cv.width}cx.beginPath();cx.arc(p.x,p.y,p.r,0,7);cx.fillStyle=`rgba(240,196,92,${p.a})`;cx.fill()}requestAnimationFrame(anim)}
 rs();addEventListener('resize',rs);anim();
 
-fetch('data.json').then(r=>r.json()).then(d=>{
+fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{
   document.querySelectorAll('[data-f]').forEach(el=>{const v=d.followers&&d.followers[el.dataset.f];if(v!=null)el.textContent=v});
   if(d.stats){if(d.stats.views)document.getElementById('statViews').textContent=d.stats.views;if(d.stats.episodes)document.getElementById('statEpisodes').textContent=d.stats.episodes}
  if(d.latest_episode){document.getElementById('latest-title').textContent=d.latest_episode.title;document.getElementById('latest').href=d.latest_episode.url}
