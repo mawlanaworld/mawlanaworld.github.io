@@ -36,6 +36,7 @@ h1{font-family:Amiri,serif;font-size:50px;line-height:1.15;background:linear-gra
 .p em small{display:block;color:var(--mut);font-weight:600;font-size:10.5px}
 .latest{display:flex;gap:14px;align-items:center;background:linear-gradient(135deg,#1a2138,#111827);border:1px solid var(--line);border-radius:20px;padding:18px;text-decoration:none;color:var(--txt)}
 .play{width:58px;height:58px;flex:none;border-radius:50%;background:linear-gradient(180deg,#f3d98b,var(--gold2));color:#171106;display:grid;place-items:center;font-size:22px;box-shadow:0 8px 26px #e8c76644}
+.latest-wrap{display:flex;flex-direction:column;gap:10px}.latest-platforms{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.latest-platforms a{display:flex;align-items:center;justify-content:center;gap:7px;padding:12px 6px;border-radius:14px;border:1px solid var(--line);background:#141b2e;color:var(--txt);text-decoration:none;font-weight:800;font-size:14px}.latest-platforms a:hover{border-color:var(--gold)}.latest-platforms img{width:20px;height:20px}
 .latest small{color:var(--gold);font-weight:800}.latest b{display:block;font-size:19px;margin-top:2px}.latest span{color:var(--mut);font-size:13px}
 .chars{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .ch{background:var(--card);border:1px solid #ffffff1c;border-radius:20px;overflow:hidden;text-align:center}
@@ -119,10 +120,18 @@ h1{font-family:Amiri,serif;font-size:50px;line-height:1.15;background:linear-gra
   </nav>
 
   <h2 class="sec-t">أحدث حلقة</h2>
-  <a class="latest" id="latest" href="https://www.youtube.com/playlist?list=PLR82KPPkBHME" target="_blank" rel="noopener">
+  <div class="latest-wrap">
+  <a class="latest" id="latest" href="https://www.youtube.com/shorts/lKK6ZysIVy4" target="_blank" rel="noopener">
     <div class="play">▶</div>
     <div><small>شوفها دلوقتي</small><b id="latest-title">الحلقة 10 | وسّع للإسعاف!</b><span>وكل الحلقات مرتبة في قائمة واحدة</span></div>
   </a>
+    <div class="latest-platforms" id="latestPlatforms">
+      <a data-lp="facebook" href="https://www.facebook.com/reel/919447507888948" target="_blank" rel="noopener">فيسبوك</a>
+      <a data-lp="tiktok" href="https://www.tiktok.com/@mawlanaworld/video/7722464914811522324" target="_blank" rel="noopener">تيك توك</a>
+      <a data-lp="youtube" href="https://www.youtube.com/shorts/lKK6ZysIVy4" target="_blank" rel="noopener">يوتيوب</a>
+      <a data-lp="instagram" href="https://www.instagram.com/mawlana.world/reel/DhSkTdxNf8M/" target="_blank" rel="noopener">إنستجرام</a>
+    </div>
+  </div>
 
   
   <h2 class="sec-t">أشهر الحلقات واللحظات</h2>
@@ -209,7 +218,7 @@ fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{
   document.querySelectorAll('[data-f]').forEach(el=>{const v=d.followers&&d.followers[el.dataset.f];if(v!=null)el.textContent=v});
   if(d.stats){if(d.stats.views)document.getElementById('statViews').textContent=d.stats.views;if(d.stats.episodes)document.getElementById('statEpisodes').textContent=d.stats.episodes}
  if(d.featured&&d.featured.length){episodes.length=0;d.featured.forEach(x=>episodes.push(x));const act=document.querySelector('.filters button.active');renderEps(act?act.dataset.filter:'all')}
- if(d.latest_episode){document.getElementById('latest-title').textContent=d.latest_episode.title;document.getElementById('latest').href=d.latest_episode.url}
+ if(d.latest_episode){document.getElementById('latest-title').textContent=d.latest_episode.title;document.getElementById('latest').href=d.latest_episode.url;if(d.latest_episode.links){document.querySelectorAll('[data-lp]').forEach(a=>{const u=d.latest_episode.links[a.dataset.lp];if(u)a.href=u})}}
 }).catch(()=>{});
 </script>
 </body>
