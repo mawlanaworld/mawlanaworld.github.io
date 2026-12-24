@@ -208,6 +208,7 @@ rs();addEventListener('resize',rs);anim();
 fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{
   document.querySelectorAll('[data-f]').forEach(el=>{const v=d.followers&&d.followers[el.dataset.f];if(v!=null)el.textContent=v});
   if(d.stats){if(d.stats.views)document.getElementById('statViews').textContent=d.stats.views;if(d.stats.episodes)document.getElementById('statEpisodes').textContent=d.stats.episodes}
+ if(d.featured&&d.featured.length){episodes.length=0;d.featured.forEach(x=>episodes.push(x));const act=document.querySelector('.filters button.active');renderEps(act?act.dataset.filter:'all')}
  if(d.latest_episode){document.getElementById('latest-title').textContent=d.latest_episode.title;document.getElementById('latest').href=d.latest_episode.url}
 }).catch(()=>{});
 </script>

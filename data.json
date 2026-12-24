@@ -13,5 +13,61 @@
  "stats": {
   "views": "67K+",
   "episodes": 10
- }
+ },
+ "featured": [
+  {
+   "platform": "tiktok",
+   "label": "تيك توك",
+   "emoji": "✨",
+   "views": "8,546 مشاهدة",
+   "title": "أهلاً بيكم في عالم مولانا!",
+   "desc": "أعلى بوست تفاعلاً — جولة سريعة وكاروسيل تعريفي بعالم مولانا وشخصيات الحارة.",
+   "url": "https://www.tiktok.com/@mawlanaworld/photo/7721239723703864583"
+  },
+  {
+   "platform": "youtube",
+   "label": "يوتيوب",
+   "emoji": "⚽",
+   "views": "4,900 مشاهدة",
+   "title": "أول مهمة لزياد.. هيقدر؟",
+   "desc": "واحدة من أكتر حلقات عالم مولانا انتشاراً! مغامرة سريعة ومشوّقة مع زياد.",
+   "url": "https://www.youtube.com/shorts/UTNd44VQy2E"
+  },
+  {
+   "platform": "facebook",
+   "label": "فيسبوك",
+   "emoji": "🚑",
+   "views": "971+ مشاهدة",
+   "title": "وسّع للإسعاف! (الحلقة 10)",
+   "desc": "عربية واحدة قفلت الطريق، وكيارا فتحته بمتر واحد.. تصرف بسيط بس بيفرق!",
+   "url": "https://www.facebook.com/reel/919447507888948"
+  },
+  {
+   "platform": "youtube",
+   "label": "يوتيوب",
+   "emoji": "👀",
+   "views": "1,300 مشاهدة",
+   "title": "الحلقة السادسة | الولد اللي شاف حكيم",
+   "desc": "اللحظة اللي غيّرت مجرى الحكاية.. ليه زياد بس هو اللي شاف حكيم؟",
+   "url": "https://www.youtube.com/shorts/ZrKNGisU9-I"
+  },
+  {
+   "platform": "tiktok",
+   "label": "تيك توك",
+   "emoji": "🪟",
+   "views": "1,176 مشاهدة",
+   "title": "الحلقة الثامنة | مين كسر الإزاز؟",
+   "desc": "لغز الكرة والإزاز في الحارة والاعتراف بالشجاعة وقت الغلط.",
+   "url": "https://www.tiktok.com/@mawlanaworld/video/7721034621831400712"
+  },
+  {
+   "platform": "youtube",
+   "label": "يوتيوب",
+   "emoji": "🧹",
+   "views": "222 مشاهدة",
+   "title": "الحلقة الخامسة | ليلة تنضيف الحارة",
+   "desc": "لما أهل الحارة قرروا يتكاتفوا ويبدأوا التغيير من نفسهم.",
+   "url": "https://www.youtube.com/shorts/nEd3pQKz0aU"
+  }
+ ]
 }
