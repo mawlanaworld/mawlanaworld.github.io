@@ -1,90 +1,101 @@
 {
- "followers": {
-  "facebook": 55,
-  "instagram": 11,
-  "tiktok": 55,
-  "youtube": 19
- },
- "latest_episode": {
-  "title": "الحلقة 12 | دورك جاي… بس مش كده!",
-  "url": "https://www.youtube.com/shorts/n2OEQoq8QoY",
-  "links": {
-   "facebook": "https://facebook.com/reel/2349999599067215/",
-   "tiktok": "https://www.tiktok.com/@mawlanaworld/video/7723295005850357013",
-   "youtube": "https://www.youtube.com/shorts/n2OEQoq8QoY",
-   "instagram": "https://www.instagram.com/reel/DhYR-jDuOsB/"
+  "followers": {
+    "facebook": 55,
+    "instagram": 11,
+    "tiktok": 55,
+    "youtube": 19
+  },
+  "latest_episode": {
+    "title": "الحلقة 12 | دورك جاي… بس مش كده!",
+    "url": "https://www.youtube.com/shorts/n2OEQoq8QoY",
+    "links": {
+      "facebook": "https://facebook.com/reel/2349999599067215/",
+      "tiktok": "https://www.tiktok.com/@mawlanaworld/video/7723295005850357013",
+      "youtube": "https://www.youtube.com/shorts/n2OEQoq8QoY",
+      "instagram": "https://www.instagram.com/reel/DhYR-jDuOsB/"
+    }
+  },
+  "updated_at": "2026-12-25",
+  "stats": {
+    "views": "67K+",
+    "episodes": 12
+  },
+  "featured": [
+    {
+      "platform": "tiktok",
+      "label": "تيك توك",
+      "emoji": "✨",
+      "views": "8,898 مشاهدة",
+      "title": "أهلاً بيكم في عالم مولانا!",
+      "desc": "أعلى بوست مشاهدة — جولة سريعة وكاروسيل تعريفي بعالم مولانا وشخصيات الحارة.",
+      "url": "https://www.tiktok.com/@mawlanaworld/photo/7721239723703864583"
+    },
+    {
+      "platform": "facebook",
+      "label": "فيسبوك",
+      "emoji": "💰",
+      "views": "6,242 مشاهدة",
+      "title": "كيارا لقت محفظة مليانة فلوس",
+      "desc": "كيارا لقت محفظة مليانة فلوس.. وانت لو لقيتها هتعمل إيه؟",
+      "url": "https://facebook.com/reel/1685195833155125/"
+    },
+    {
+      "platform": "facebook",
+      "label": "فيسبوك",
+      "emoji": "🎬",
+      "views": "5,920 مشاهدة",
+      "title": "من كواليس عالم مولانا",
+      "desc": "من كواليس عالم مولانا.. تابعنا عشان توصلك الحلقة الجاية.",
+      "url": "https://facebook.com/reel/1140222325565906/"
+    },
+    {
+      "platform": "youtube",
+      "label": "يوتيوب",
+      "emoji": "⚽",
+      "views": "5,044 مشاهدة",
+      "title": "أول مهمة لزياد.. هيقدر؟",
+      "desc": "واحدة من أكتر مقاطع عالم مولانا انتشاراً! مغامرة سريعة ومشوّقة مع زياد.",
+      "url": "https://www.youtube.com/shorts/FSnZw-wIGO4"
+    },
+    {
+      "platform": "facebook",
+      "label": "فيسبوك",
+      "emoji": "👛",
+      "views": "3,311 مشاهدة",
+      "title": "الحلقة التاسعة | المحفظة اللي وقعت",
+      "desc": "كيارا لقت محفظة مليانة فلوس في الشارع.. الأمانة ما بتتاخدش حتى لو محدش شايف.",
+      "url": "https://facebook.com/reel/2918210075245609/"
+    },
+    {
+      "platform": "facebook",
+      "label": "فيسبوك",
+      "emoji": "🚌",
+      "views": "1,716 مشاهدة",
+      "title": "اللي معهوش أجرة يركب",
+      "desc": "اللي معهوش أجرة يركب.. حصلت معاك قبل كده؟",
+      "url": "https://facebook.com/reel/1748250526920529/"
+    }
+  ],
+  "qaada": {
+    "status": "انتظرونا قريبًا",
+    "title": "قعدة مولانا",
+    "sub": "قعدة أسبوعية مع مولانا وكيارا.. تابعنا على منصتك",
+    "links": {
+      "facebook": "https://www.facebook.com/mawlanaworld",
+      "tiktok": "https://www.tiktok.com/@mawlanaworld",
+      "youtube": "https://www.youtube.com/@mawlanaworld",
+      "instagram": "https://www.instagram.com/mawlana.world"
+    }
+  },
+  "entertainment": {
+    "status": "انتظرونا قريبًا",
+    "title": "الحلقات الترفيهية",
+    "sub": "حلقات ترفيهية من عالم مولانا.. تابعنا على منصتك",
+    "links": {
+      "facebook": "https://www.facebook.com/mawlanaworld",
+      "tiktok": "https://www.tiktok.com/@mawlanaworld",
+      "youtube": "https://www.youtube.com/@mawlanaworld",
+      "instagram": "https://www.instagram.com/mawlana.world"
+    }
   }
- },
- "updated_at": "2026-12-25",
- "stats": {
-  "views": "67K+",
-  "episodes": 12
- },
- "featured": [
-  {
-   "platform": "tiktok",
-   "label": "تيك توك",
-   "emoji": "✨",
-   "views": "8,898 مشاهدة",
-   "title": "أهلاً بيكم في عالم مولانا!",
-   "desc": "أعلى بوست مشاهدة — جولة سريعة وكاروسيل تعريفي بعالم مولانا وشخصيات الحارة.",
-   "url": "https://www.tiktok.com/@mawlanaworld/photo/7721239723703864583"
-  },
-  {
-   "platform": "facebook",
-   "label": "فيسبوك",
-   "emoji": "💰",
-   "views": "6,242 مشاهدة",
-   "title": "كيارا لقت محفظة مليانة فلوس",
-   "desc": "كيارا لقت محفظة مليانة فلوس.. وانت لو لقيتها هتعمل إيه؟",
-   "url": "https://facebook.com/reel/1685195833155125/"
-  },
-  {
-   "platform": "facebook",
-   "label": "فيسبوك",
-   "emoji": "🎬",
-   "views": "5,920 مشاهدة",
-   "title": "من كواليس عالم مولانا",
-   "desc": "من كواليس عالم مولانا.. تابعنا عشان توصلك الحلقة الجاية.",
-   "url": "https://facebook.com/reel/1140222325565906/"
-  },
-  {
-   "platform": "youtube",
-   "label": "يوتيوب",
-   "emoji": "⚽",
-   "views": "5,044 مشاهدة",
-   "title": "أول مهمة لزياد.. هيقدر؟",
-   "desc": "واحدة من أكتر مقاطع عالم مولانا انتشاراً! مغامرة سريعة ومشوّقة مع زياد.",
-   "url": "https://www.youtube.com/shorts/FSnZw-wIGO4"
-  },
-  {
-   "platform": "facebook",
-   "label": "فيسبوك",
-   "emoji": "👛",
-   "views": "3,311 مشاهدة",
-   "title": "الحلقة التاسعة | المحفظة اللي وقعت",
-   "desc": "كيارا لقت محفظة مليانة فلوس في الشارع.. الأمانة ما بتتاخدش حتى لو محدش شايف.",
-   "url": "https://facebook.com/reel/2918210075245609/"
-  },
-  {
-   "platform": "facebook",
-   "label": "فيسبوك",
-   "emoji": "🚌",
-   "views": "1,716 مشاهدة",
-   "title": "اللي معهوش أجرة يركب",
-   "desc": "اللي معهوش أجرة يركب.. حصلت معاك قبل كده؟",
-   "url": "https://facebook.com/reel/1748250526920529/"
-  }
- ],
- "qaada": {
-  "status": "انتظرونا قريبًا",
-  "title": "قعدة مولانا",
-  "sub": "قعدة أسبوعية مع مولانا وكيارا.. تابعنا على منصتك",
-  "links": {
-   "facebook": "https://www.facebook.com/mawlanaworld",
-   "tiktok": "https://www.tiktok.com/@mawlanaworld",
-   "youtube": "https://www.youtube.com/@mawlanaworld",
-   "instagram": "https://www.instagram.com/mawlana.world"
-  }
- }
 }
