@@ -169,6 +169,21 @@ h1{font-family:Amiri,serif;font-size:50px;line-height:1.15;background:linear-gra
     </div>
   </div>
 
+    <div>  <h2 class="sec-t">الحلقات الترفيهية</h2>
+  <div class="latest-wrap">
+  <div class="latest" id="ent">
+    <div class="play">🎭</div>
+    <div><small id="ent-status">انتظرونا قريبًا</small><b id="ent-title">الحلقات الترفيهية</b><span id="ent-sub">حلقات ترفيهية من عالم مولانا.. تابعنا على منصتك</span></div>
+  </div>
+    <div class="latest-platforms" id="entPlatforms">
+      <a data-ep="facebook" href="https://www.facebook.com/mawlanaworld" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="#1877F2"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg>فيسبوك</a>
+      <a data-ep="tiktok" href="https://www.tiktok.com/@mawlanaworld" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M16.6 3c.4 2.2 1.8 3.6 4.1 3.8v3c-1.6 0-3-.5-4.1-1.3v6.3c0 3.4-2.4 5.7-5.6 5.7A5.4 5.4 0 0 1 5.5 15c0-3.1 2.5-5.5 5.8-5.3v3.1c-1.5-.3-2.8.7-2.8 2.2 0 1.3 1 2.3 2.4 2.3 1.5 0 2.6-1.1 2.6-2.9V3h3.1z"/></svg>تيك توك</a>
+      <a data-ep="youtube" href="https://www.youtube.com/@mawlanaworld" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="#FF0000"><path d="M23 12s0-3.3-.4-4.8a2.5 2.5 0 0 0-1.8-1.8C19.3 5 12 5 12 5s-7.3 0-8.8.4A2.5 2.5 0 0 0 1.4 7.2C1 8.7 1 12 1 12s0 3.3.4 4.8c.2.9.9 1.6 1.8 1.8 1.5.4 8.8.4 8.8.4s7.3 0 8.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.5.4-4.8.4-4.8zM9.8 15.5v-7l6 3.5-6 3.5z"/></svg>يوتيوب</a>
+      <a data-ep="instagram" href="https://www.instagram.com/mawlana.world" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E1306C" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="#E1306C" stroke="none"/></svg>إنستجرام</a>
+    
+    </div>
+  </div>
+
   <h2 class="sec-t">أشهر الحلقات واللحظات</h2>
   <div class="filters">
     <button class="active" data-filter="all" type="button">الكل</button>
@@ -255,6 +270,7 @@ fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{
  if(d.featured&&d.featured.length){episodes.length=0;d.featured.forEach(x=>episodes.push(x));const act=document.querySelector('.filters button.active');renderEps(act?act.dataset.filter:'all')}
  if(d.latest_episode){document.getElementById('latest-title').textContent=d.latest_episode.title;if(d.latest_episode.links){document.querySelectorAll('[data-lp]').forEach(a=>{const u=d.latest_episode.links[a.dataset.lp];if(u)a.href=u})}}
  if(d.qaada){if(d.qaada.title)document.getElementById('qaada-title').textContent=d.qaada.title;if(d.qaada.status)document.getElementById('qaada-status').textContent=d.qaada.status;if(d.qaada.sub)document.getElementById('qaada-sub').textContent=d.qaada.sub;if(d.qaada.links){document.querySelectorAll('[data-qp]').forEach(a=>{const u=d.qaada.links[a.dataset.qp];if(u)a.href=u})}}
+ if(d.ent){if(d.ent.title)document.getElementById('ent-title').textContent=d.ent.title;if(d.ent.status)document.getElementById('ent-status').textContent=d.ent.status;if(d.ent.sub)document.getElementById('ent-sub').textContent=d.ent.sub;if(d.ent.links){document.querySelectorAll('[data-ep]').forEach(a=>{const u=d.ent.links[a.dataset.qp];if(u)a.href=u})}}
 }).catch(()=>{});
 </script>
 </body>
