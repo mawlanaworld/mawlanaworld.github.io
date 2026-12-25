@@ -1,79 +1,79 @@
 {
  "followers": {
-  "facebook": 54,
+  "facebook": 55,
   "instagram": 11,
-  "tiktok": 52,
+  "tiktok": 56,
   "youtube": 19
  },
  "latest_episode": {
-  "title": "الحلقة 10 | وسّع للإسعاف!",
-  "url": "https://www.youtube.com/shorts/lKK6ZysIVy4",
+  "title": "الحلقة 11 | قبل ما تبعت… اتأكد!",
+  "url": "https://www.youtube.com/shorts/Qcc5WJLvPLw",
   "links": {
-   "facebook": "https://www.facebook.com/reel/919447507888948",
-   "tiktok": "https://www.tiktok.com/@mawlanaworld/video/7722464914811522324",
-   "youtube": "https://www.youtube.com/shorts/lKK6ZysIVy4",
-   "instagram": "https://www.instagram.com/mawlana.world/reel/DhSkTdxNf8M/"
+   "facebook": "https://facebook.com/reel/1748640670168854/",
+   "tiktok": "https://www.tiktok.com/@mawlanaworld/video/7722753660970650900",
+   "youtube": "https://www.youtube.com/shorts/Qcc5WJLvPLw",
+   "instagram": "https://www.instagram.com/reel/DhUi6Q7prXQ/"
   }
  },
  "updated_at": "2026-12-24",
  "stats": {
   "views": "67K+",
-  "episodes": 10
+  "episodes": 11
  },
  "featured": [
   {
    "platform": "tiktok",
    "label": "تيك توك",
    "emoji": "✨",
-   "views": "8,546 مشاهدة",
+   "views": "8,731 مشاهدة",
    "title": "أهلاً بيكم في عالم مولانا!",
-   "desc": "أعلى بوست تفاعلاً — جولة سريعة وكاروسيل تعريفي بعالم مولانا وشخصيات الحارة.",
+   "desc": "أعلى بوست مشاهدة — جولة سريعة وكاروسيل تعريفي بعالم مولانا وشخصيات الحارة.",
    "url": "https://www.tiktok.com/@mawlanaworld/photo/7721239723703864583"
+  },
+  {
+   "platform": "facebook",
+   "label": "فيسبوك",
+   "emoji": "💰",
+   "views": "6,242 مشاهدة",
+   "title": "كيارا لقت محفظة مليانة فلوس",
+   "desc": "كيارا لقت محفظة مليانة فلوس.. وانت لو لقيتها هتعمل إيه؟",
+   "url": "https://facebook.com/reel/1685195833155125/"
+  },
+  {
+   "platform": "facebook",
+   "label": "فيسبوك",
+   "emoji": "🎬",
+   "views": "5,920 مشاهدة",
+   "title": "من كواليس عالم مولانا",
+   "desc": "من كواليس عالم مولانا.. تابعنا عشان توصلك الحلقة الجاية.",
+   "url": "https://facebook.com/reel/1140222325565906/"
   },
   {
    "platform": "youtube",
    "label": "يوتيوب",
    "emoji": "⚽",
-   "views": "4,900 مشاهدة",
+   "views": "5,041 مشاهدة",
    "title": "أول مهمة لزياد.. هيقدر؟",
-   "desc": "واحدة من أكتر حلقات عالم مولانا انتشاراً! مغامرة سريعة ومشوّقة مع زياد.",
-   "url": "https://www.youtube.com/shorts/UTNd44VQy2E"
+   "desc": "واحدة من أكتر مقاطع عالم مولانا انتشاراً! مغامرة سريعة ومشوّقة مع زياد.",
+   "url": "https://www.youtube.com/shorts/FSnZw-wIGO4"
   },
   {
    "platform": "facebook",
    "label": "فيسبوك",
-   "emoji": "🚑",
-   "views": "971+ مشاهدة",
-   "title": "وسّع للإسعاف! (الحلقة 10)",
-   "desc": "عربية واحدة قفلت الطريق، وكيارا فتحته بمتر واحد.. تصرف بسيط بس بيفرق!",
-   "url": "https://www.facebook.com/reel/919447507888948"
+   "emoji": "👛",
+   "views": "3,311 مشاهدة",
+   "title": "الحلقة التاسعة | المحفظة اللي وقعت",
+   "desc": "كيارا لقت محفظة مليانة فلوس في الشارع.. الأمانة ما بتتاخدش حتى لو محدش شايف.",
+   "url": "https://facebook.com/reel/2918210075245609/"
   },
   {
-   "platform": "youtube",
-   "label": "يوتيوب",
-   "emoji": "👀",
-   "views": "1,300 مشاهدة",
-   "title": "الحلقة السادسة | الولد اللي شاف حكيم",
-   "desc": "اللحظة اللي غيّرت مجرى الحكاية.. ليه زياد بس هو اللي شاف حكيم؟",
-   "url": "https://www.youtube.com/shorts/ZrKNGisU9-I"
-  },
-  {
-   "platform": "tiktok",
-   "label": "تيك توك",
-   "emoji": "🪟",
-   "views": "1,176 مشاهدة",
-   "title": "الحلقة الثامنة | مين كسر الإزاز؟",
-   "desc": "لغز الكرة والإزاز في الحارة والاعتراف بالشجاعة وقت الغلط.",
-   "url": "https://www.tiktok.com/@mawlanaworld/video/7721034621831400712"
-  },
-  {
-   "platform": "youtube",
-   "label": "يوتيوب",
-   "emoji": "🧹",
-   "views": "222 مشاهدة",
-   "title": "الحلقة الخامسة | ليلة تنضيف الحارة",
-   "desc": "لما أهل الحارة قرروا يتكاتفوا ويبدأوا التغيير من نفسهم.",
-   "url": "https://www.youtube.com/shorts/nEd3pQKz0aU"
+   "platform": "facebook",
+   "label": "فيسبوك",
+   "emoji": "🚌",
+   "views": "1,716 مشاهدة",
+   "title": "اللي معهوش أجرة يركب",
+   "desc": "اللي معهوش أجرة يركب.. حصلت معاك قبل كده؟",
+   "url": "https://facebook.com/reel/1748250526920529/"
   }
  ],
  "qaada": {
