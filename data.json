@@ -3,7 +3,7 @@
     "facebook": 76,
     "instagram": 17,
     "tiktok": 62,
-    "youtube": 22
+    "youtube": 31
   },
   "latest_episode": {
     "title": "الحلقة 17 | الدليفري وصل غلط!",
@@ -15,9 +15,9 @@
       "instagram": "https://www.instagram.com/reel/DhldeW5HOev/"
     }
   },
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "stats": {
-    "views": "105K+",
+    "views": "110K+",
     "episodes": 17
   },
   "featured": [
@@ -25,7 +25,7 @@
       "platform": "tiktok",
       "label": "تيك توك",
       "emoji": "✨",
-      "views": "9,591 مشاهدة",
+      "views": "9,805 مشاهدة",
       "title": "أهلاً بيكم في عالم مولانا!",
       "desc": "أعلى بوست مشاهدة — جولة سريعة وكاروسيل تعريفي بعالم مولانا وشخصيات الحارة.",
       "url": "https://www.tiktok.com/@mawlanaworld/photo/7721239723703864583"
@@ -34,7 +34,7 @@
       "platform": "facebook",
       "label": "فيسبوك",
       "emoji": "💰",
-      "views": "6,265 مشاهدة",
+      "views": "6,266 مشاهدة",
       "title": "كيارا لقت محفظة مليانة فلوس",
       "desc": "كيارا لقت محفظة مليانة فلوس.. وانت لو لقيتها هتعمل إيه؟",
       "url": "https://facebook.com/reel/1685195833155125/"
@@ -61,7 +61,7 @@
       "platform": "facebook",
       "label": "فيسبوك",
       "emoji": "🚕",
-      "views": "3,326 مشاهدة",
+      "views": "3,333 مشاهدة",
       "title": "الحلقة 14 | أنا في الطريق!",
       "desc": "أنا في الطريق… وهو لسه بالبيجامة بيصب الشاي! وانت، آخر مرة قلتها وانت لسه في البيت كانت إمتى؟",
       "url": "https://facebook.com/reel/1930594984572292/"
@@ -88,14 +88,14 @@
     }
   },
   "entertainment": {
-    "status": "انتظرونا قريبًا",
-    "title": "الحلقات الترفيهية",
+    "status": "حلقة ترفيهية جديدة",
+    "title": "الشاشة بتدخّل ولا بتخرّج؟!",
     "sub": "شوف أبطالنا بشكل تاني",
     "links": {
-      "facebook": "https://www.facebook.com/mawlanaworld",
-      "tiktok": "https://www.tiktok.com/@mawlanaworld",
-      "youtube": "https://www.youtube.com/@mawlanaworld",
-      "instagram": "https://www.instagram.com/mawlana.world"
+      "facebook": "https://facebook.com/reel/1729861665599188/",
+      "tiktok": "https://www.tiktok.com/@mawlanaworld/video/7724953981562244404",
+      "youtube": "https://www.youtube.com/watch?v=eWO-DcqbVEw",
+      "instagram": "https://www.instagram.com/reel/DhjzkTsuWQY/"
     }
   }
 }
