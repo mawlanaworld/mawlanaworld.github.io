@@ -166,6 +166,16 @@ h1{font-size:58px;letter-spacing:0}
 .series-body small,.series-body h3,.series-body p{text-shadow:0 2px 6px #000,0 0 18px #000,0 0 34px #000}
 .series-body h3{color:#fff}
 .series-body p{color:#fff3cf;font-weight:700}
+
+/* featured like series cards: image fills, text on image */
+.ep{position:relative;padding:0}
+.ep .thumb{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;object-position:center;background:none}
+.ep .body{position:absolute;inset-inline:0;bottom:0;padding:18px;background:none}
+.ep .body h3,.ep .body p,.ep .body .top,.ep .body .go{text-shadow:0 2px 6px #000,0 0 18px #000,0 0 34px #000}
+.ep .body h3{color:#fff;font-size:19px}
+.ep .body p{color:#fff3cf;font-weight:700}
+.ep .body .top{color:#fff}
+@media(max-width:560px){.ep .thumb{height:auto}}
 </style>
 </head>
 <body>
