@@ -117,6 +117,40 @@ h1{font-family:Amiri,serif;font-size:50px;line-height:1.15;background:linear-gra
 .villains b{color:var(--gold);font-size:20px}.villains p{color:var(--mut);line-height:1.9;margin-top:6px}
 .ep{overflow:hidden;padding:0}.ep .thumb{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;display:block}.ep .body{padding:16px}
 @media(min-width:900px){.series{grid-template-columns:1.25fr 1fr}.series-card h3{font-size:38px}}
+
+/* v2 polish */
+body{background:radial-gradient(900px 500px at 50% -100px,#3a2c07 0,transparent 60%),radial-gradient(700px 700px at 100% 40%,#16264d55,transparent 60%),#05070d}
+.hero{border-radius:32px;border-color:#e8c76655;box-shadow:0 30px 80px #000c,0 0 60px #e8c76618}
+.hero img.cover{filter:saturate(1.15) contrast(1.05)}
+.hero:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,#05070de8 88%);pointer-events:none}
+.hero-in{margin-top:-70px;padding-bottom:28px}
+.medallion{width:104px;height:104px;border-width:4px}
+h1{font-size:58px;letter-spacing:0}
+.tag{font-size:19px;color:#fff3cf;text-shadow:0 2px 14px #000}
+.trio{display:flex;justify-content:center;gap:14px;margin-top:18px}
+.trio figure{text-align:center}
+.trio img{width:74px;height:74px;border-radius:50%;object-fit:cover;object-position:top;border:3px solid var(--gold);box-shadow:0 10px 28px #000a}
+.trio figcaption{font-size:12.5px;font-weight:800;color:var(--gold);margin-top:5px}
+.live{background:#e8c766;color:#171106;border:0;padding:9px 20px;font-size:14.5px;box-shadow:0 10px 30px #e8c76644}
+.live i{background:#b91c1c;box-shadow:0 0 10px #ef4444}
+.stat{background:linear-gradient(180deg,#ffffff10,#ffffff05);border-color:#e8c7662e;border-radius:20px;padding:18px 6px;backdrop-filter:blur(12px)}
+.stat b{font-size:24px}
+.p{border-radius:20px;background:linear-gradient(180deg,#ffffff0d,#ffffff04)}
+.series-card{padding:30px;border-radius:28px;min-height:210px;display:flex;flex-direction:column;justify-content:flex-end;background-size:cover;background-position:center top}
+.series-card.new{background-position:center 30%;background-image:linear-gradient(180deg,#05070d55,#05070df5 80%),url('assets/facebook-cover.png')}
+.series-card.archive{background-image:linear-gradient(180deg,#05070d22,#05070df2 78%),url('assets/featured/wallet.jpg')}
+.series-card h3{font-size:36px;text-shadow:0 3px 18px #000}
+.series-card p{text-shadow:0 2px 10px #000}
+.latest{border-radius:24px;background:linear-gradient(135deg,#1c2745,#0d1322);box-shadow:inset 0 1px 0 #ffffff14}
+.play{width:64px;height:64px;font-size:24px}
+.latest-platforms a{border-radius:16px;padding:14px 6px;background:#ffffff08}
+.ep{border-radius:22px;transition:.25s}.ep:hover{transform:translateY(-4px);box-shadow:0 18px 44px #0009}
+.ep .thumb{aspect-ratio:4/3}
+.ac{border-radius:20px}
+.villains{background:linear-gradient(135deg,#2a0d12,#0d1322);border:1px solid #ef444455}
+.villains b{color:#fca5a5}
+.cta{border-radius:30px}
+@media(min-width:900px){h1{font-size:84px}.trio img{width:92px;height:92px}.hero-in{margin-top:-90px}}
 </style>
 </head>
 <body>
@@ -125,6 +159,7 @@ h1{font-family:Amiri,serif;font-size:50px;line-height:1.15;background:linear-gra
     <img class="medallion" src="assets/logo-dark.png" alt="شعار عالم مولانا">
     <h1>عالم مولانا</h1>
     <div class="tag">مسلسل جديد هيبتدي… والظلم هيشوف يوم مش سعيد</div>
+    <div class="trio"><figure><img src="assets/faces/mawlana.jpg" alt="مولانا"><figcaption>مولانا</figcaption></figure><figure><img src="assets/faces/kiara.jpg" alt="كيارا"><figcaption>كيارا</figcaption></figure><figure><img src="assets/faces/genie.jpg" alt="حكيم"><figcaption>حكيم</figcaption></figure></div>
     <div class="live"><i></i> الإعلان التشويقي قريبًا</div>
   </div></header>
 
@@ -145,7 +180,7 @@ h1{font-family:Amiri,serif;font-size:50px;line-height:1.15;background:linear-gra
   </nav>
 
   <section class="series">
-    <article class="series-card"><small>قريبًا</small><h3>عالم مولانا</h3><p>قصة واحدة طويلة… والخصم بيصنع المشكلة.</p><a href="https://www.youtube.com/playlist?list=PLEtvk9cipDzs" target="_blank" rel="noopener">قائمة المسلسل على يوتيوب</a></article>
+    <article class="series-card new"><small>قريبًا</small><h3>عالم مولانا</h3><p>قصة واحدة طويلة… والخصم بيصنع المشكلة.</p><a href="https://www.youtube.com/playlist?list=PLEtvk9cipDzs" target="_blank" rel="noopener">قائمة المسلسل على يوتيوب</a></article>
     <article class="series-card archive"><small>الأرشيف</small><h3>مواقف مولانا</h3><p>كل المواقف اللي فاتت في مكان واحد.</p><a href="https://www.youtube.com/playlist?list=PLR82KPPkBHME" target="_blank" rel="noopener">شوف المواقف</a></article>
   </section>
 
