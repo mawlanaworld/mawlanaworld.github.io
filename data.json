@@ -27,8 +27,9 @@
       "emoji": "✨",
       "views": "10.2K مشاهدة",
       "title": "أهلاً بيكم في عالم مولانا!",
-      "desc": "أعلى بوست مشاهدة — جولة سريعة وكاروسيل تعريفي بعالم مولانا وشخصيات الحارة.",
-      "url": "https://www.tiktok.com/@mawlanaworld/photo/7721239723703864583"
+      "desc": "جولة سريعة في عالم مولانا.",
+      "url": "https://www.tiktok.com/@mawlanaworld/photo/7721239723703864583",
+      "img": "assets/featured/intro.jpg"
     },
     {
       "platform": "facebook",
@@ -36,8 +37,9 @@
       "emoji": "💰",
       "views": "6,266 مشاهدة",
       "title": "كيارا لقت محفظة مليانة فلوس",
-      "desc": "كيارا لقت محفظة مليانة فلوس.. وانت لو لقيتها هتعمل إيه؟",
-      "url": "https://facebook.com/reel/1685195833155125/"
+      "desc": "الأمانة ما بتتاخدش.",
+      "url": "https://facebook.com/reel/1685195833155125/",
+      "img": "assets/featured/wallet.jpg"
     },
     {
       "platform": "facebook",
@@ -45,8 +47,9 @@
       "emoji": "🎬",
       "views": "5,922 مشاهدة",
       "title": "من كواليس عالم مولانا",
-      "desc": "من كواليس عالم مولانا.. تابعنا عشان توصلك الحلقة الجاية.",
-      "url": "https://facebook.com/reel/1140222325565906/"
+      "desc": "من كواليس الحكاية.",
+      "url": "https://facebook.com/reel/1140222325565906/",
+      "img": "assets/featured/behind.jpg"
     },
     {
       "platform": "youtube",
@@ -54,8 +57,9 @@
       "emoji": "⚽",
       "views": "5,050 مشاهدة",
       "title": "أول مهمة لزياد.. هيقدر؟",
-      "desc": "واحدة من أكتر مقاطع عالم مولانا انتشاراً! مغامرة سريعة ومشوّقة مع زياد.",
-      "url": "https://www.youtube.com/shorts/FSnZw-wIGO4"
+      "desc": "مغامرة زياد المشوّقة.",
+      "url": "https://www.youtube.com/shorts/FSnZw-wIGO4",
+      "img": "assets/featured/ziad.jpg"
     },
     {
       "platform": "facebook",
@@ -63,8 +67,9 @@
       "emoji": "🚕",
       "views": "3,340 مشاهدة",
       "title": "الحلقة 14 | أنا في الطريق!",
-      "desc": "أنا في الطريق… وهو لسه بالبيجامة بيصب الشاي! وانت، آخر مرة قلتها وانت لسه في البيت كانت إمتى؟",
-      "url": "https://facebook.com/reel/1930594984572292/"
+      "desc": "قال «أنا في الطريق» وهو في البيت!",
+      "url": "https://facebook.com/reel/1930594984572292/",
+      "img": "assets/featured/ep14.jpg"
     },
     {
       "platform": "facebook",
@@ -72,14 +77,15 @@
       "emoji": "👛",
       "views": "3,318 مشاهدة",
       "title": "الحلقة التاسعة | المحفظة اللي وقعت",
-      "desc": "كيارا لقت محفظة مليانة فلوس في الشارع.. الأمانة ما بتتاخدش حتى لو محدش شايف.",
-      "url": "https://facebook.com/reel/2918210075245609/"
+      "desc": "الأمانة ما بتتاخدش.",
+      "url": "https://facebook.com/reel/2918210075245609/",
+      "img": "assets/featured/wallet.jpg"
     }
   ],
   "qaada": {
     "status": "انتظرونا قريبًا",
     "title": "قعدة مولانا",
-    "sub": "قعدة أسبوعية مع مولانا وكيارا.. تابعنا على منصتك",
+    "sub": "قعدة أسبوعية مع مولانا وكيارا",
     "links": {
       "facebook": "https://www.facebook.com/mawlanaworld",
       "tiktok": "https://www.tiktok.com/@mawlanaworld",
