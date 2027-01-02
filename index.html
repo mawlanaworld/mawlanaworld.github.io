@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>عالم مولانا | أفلام كرتونية قصيرة وحكايات مصرية</title>
-<meta name="description" content="عالم مولانا — أفلام كرتونية قصيرة وحكايات مصرية من قلب الشارع. حلقة جديدة كل يوم.">
+<title>عالم مولانا | مسلسل جديد هيبتدي</title>
+<meta name="description" content="عالم مولانا — مسلسل كرتوني مصري جديد هيبتدي، ومواقف مولانا وحكايات من قلب الشارع.">
 <link rel="icon" href="assets/logo-dark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
@@ -48,7 +48,7 @@ h1{font-family:Amiri,serif;font-size:50px;line-height:1.15;background:linear-gra
 .foot{text-align:center;color:var(--mut);font-size:13px;margin-top:34px;line-height:2}
 .foot img{width:52px;height:52px;border-radius:50%;border:2px solid var(--gold);object-fit:cover}
 
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:16px}
 .stat{background:var(--card);border:1px solid #ffffff1c;border-radius:16px;padding:14px 4px;text-align:center}
 .stat b{color:var(--gold);font-size:20px;display:block}.stat span{color:var(--mut);font-size:11.5px}
 .filters{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
@@ -91,7 +91,7 @@ h1{font-family:Amiri,serif;font-size:50px;line-height:1.15;background:linear-gra
 .modal-card img{width:190px;aspect-ratio:4/5;object-fit:cover;border-radius:16px;border:1px solid var(--line)}
 .modal-card .say{color:var(--gold);font-weight:800;margin-top:12px}
 @media(max-width:560px){.all-chars{grid-template-columns:repeat(5,1fr);gap:7px}.ac b{font-size:11px}}
-@media(max-width:560px){.eps{grid-template-columns:1fr}.stats{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){.eps{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){h1{font-size:44px}.plat{grid-template-columns:1fr}.ch img{height:150px}}
 
 .duo{display:flex;flex-direction:column}
@@ -99,7 +99,7 @@ h1{font-family:Amiri,serif;font-size:50px;line-height:1.15;background:linear-gra
  .wrap{max-width:1280px;padding:0 36px 64px}
  .hero img.cover{aspect-ratio:21/9}
  h1{font-size:74px}.tag{font-size:20px}.medallion{width:118px;height:118px}
- .stats{gap:16px}.stat b{font-size:28px}.stat span{font-size:14px}
+ .stats{grid-template-columns:repeat(4,1fr);gap:16px}.stat b{font-size:28px}.stat span{font-size:14px}
  .plat{grid-template-columns:repeat(4,1fr);gap:16px}
  .duo{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;align-items:start}.duo .latest-platforms{grid-template-columns:1fr 1fr}.duo{align-items:stretch}.duo .latest{min-height:150px;box-sizing:border-box}.duo .latest b{font-size:21px;line-height:1.35}.duo .latest span{line-height:1.5}
  .eps{grid-template-columns:repeat(3,1fr);gap:16px}
@@ -107,6 +107,16 @@ h1{font-family:Amiri,serif;font-size:50px;line-height:1.15;background:linear-gra
  .sec-t{font-size:26px;margin-top:42px}
  .latest b{font-size:22px}
 }
+
+.series{display:grid;grid-template-columns:1fr;gap:14px;margin-top:18px}
+.series-card{border-radius:24px;padding:24px;border:1px solid var(--line);background:linear-gradient(135deg,#241b08,#111827 58%);position:relative;overflow:hidden}
+.series-card.archive{background:linear-gradient(135deg,#131c31,#0d1322)}
+.series-card small{color:var(--gold);font-weight:900}.series-card h3{font-size:30px;margin:6px 0}.series-card p{color:#e9dec0;line-height:1.9}
+.series-card a{display:inline-block;margin-top:16px;background:linear-gradient(180deg,#f3d98b,var(--gold2));color:#171106;font-weight:900;text-decoration:none;border-radius:999px;padding:11px 22px}
+.villains{margin-top:16px;border:1px dashed #e8c76666;border-radius:20px;padding:20px;text-align:center;background:#0d1322aa}
+.villains b{color:var(--gold);font-size:20px}.villains p{color:var(--mut);line-height:1.9;margin-top:6px}
+.ep{overflow:hidden;padding:0}.ep .thumb{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;display:block}.ep .body{padding:16px}
+@media(min-width:900px){.series{grid-template-columns:1.25fr 1fr}.series-card h3{font-size:38px}}
 </style>
 </head>
 <body>
@@ -114,15 +124,16 @@ h1{font-family:Amiri,serif;font-size:50px;line-height:1.15;background:linear-gra
   <header class="hero"><img class="cover" src="assets/facebook-cover.png" alt="عالم مولانا"><div class="hero-in">
     <img class="medallion" src="assets/logo-dark.png" alt="شعار عالم مولانا">
     <h1>عالم مولانا</h1>
-    <div class="tag">أفلام كرتونية قصيرة وحكايات مصرية من قلب الشارع</div>
-    <div class="live"><i></i> حلقة جديدة كل يوم</div>
+    <div class="tag">مسلسل جديد هيبتدي… والظلم هيشوف يوم مش سعيد</div>
+    <div class="live"><i></i> الإعلان التشويقي قريبًا</div>
   </div></header>
 
   
   <section class="stats stats3">
     <div class="stat"><b id="statViews">25K+</b><span>مشاهدة عبر المنصات</span></div>
-    <div class="stat"><b id="statEpisodes">10</b><span>حلقات منشورة</span></div>
+    <div class="stat"><b id="statEpisodes">10</b><span>موقفًا منشورًا</span></div>
     <div class="stat"><b>4</b><span>منصات رسمية</span></div>
+    <div class="stat"><img id="visitorBadge" alt="عداد زوار الموقع" style="height:30px;max-width:100%"><span>عداد الزوار</span></div>
   </section>
 
   <h2 class="sec-t">تابعنا على منصاتنا</h2>
@@ -133,12 +144,17 @@ h1{font-family:Amiri,serif;font-size:50px;line-height:1.15;background:linear-gra
     <a class="p" href="https://www.instagram.com/mawlana.world" target="_blank" rel="noopener"><div class="ico ig">◎</div><div><b>إنستجرام</b><span>@mawlana.world</span></div><em><span data-f="instagram">11</span><small>متابع</small></em></a>
   </nav>
 
+  <section class="series">
+    <article class="series-card"><small>قريبًا</small><h3>عالم مولانا</h3><p>قصة واحدة طويلة… والخصم بيصنع المشكلة.</p><a href="https://www.youtube.com/playlist?list=PLEtvk9cipDzs" target="_blank" rel="noopener">قائمة المسلسل على يوتيوب</a></article>
+    <article class="series-card archive"><small>الأرشيف</small><h3>مواقف مولانا</h3><p>كل المواقف اللي فاتت في مكان واحد.</p><a href="https://www.youtube.com/playlist?list=PLR82KPPkBHME" target="_blank" rel="noopener">شوف المواقف</a></article>
+  </section>
+
   <div class="duo">
-    <div>  <h2 class="sec-t">أحدث حلقة</h2>
+    <div>  <h2 class="sec-t">أحدث موقف</h2>
   <div class="latest-wrap">
   <div class="latest" id="latest">
     <div class="play">▶</div>
-    <div><small>حلقة جديدة</small><b id="latest-title">الحلقة 10 | وسّع للإسعاف!</b><span>شوفها على منصتك المفضلة</span></div>
+    <div><small>مواقف مولانا</small><b id="latest-title">الحلقة 10 | وسّع للإسعاف!</b><span>شوفها على منصتك المفضلة</span></div>
   </div>
     <div class="latest-platforms" id="latestPlatforms">
       <a data-lp="facebook" href="https://www.facebook.com/reel/919447507888948" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="#1877F2"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg>فيسبوك</a>
@@ -195,13 +211,14 @@ h1{font-family:Amiri,serif;font-size:50px;line-height:1.15;background:linear-gra
   </div>
   <section class="eps" id="episodesGrid"></section>
 
-  <h2 class="sec-t">أبطال العالم</h2>
+  <h2 class="sec-t">أبطالنا وفريقهم</h2>
   <section class="all-chars" id="charsGrid"></section>
+  <section class="villains"><b>والخصوم؟ لسه مستخبيين…</b><p>هنكشفهم واحد واحد مع الحلقات.</p></section>
 
   <h2 class="sec-t">شارك في الحكاية</h2>
   <section class="cta">
     <div style="font-size:44px">🎬</div><h3>عندك فكرة حلقة أو موقف من شارعك؟</h3>
-    <p>ابعتلنا فكرتك أو اقتراح لشخصية جديدة، وممكن تلاقيها بطلة الحلقة الجاية في عالم مولانا!</p>
+    <p>ابعتلنا فكرتك… ممكن تبقى الحلقة الجاية!</p>
     <div class="row">
       <a class="btn-gold" href="https://www.facebook.com/mawlanaworld" target="_blank" rel="noopener">راسلنا على فيسبوك</a>
       <button class="btn-ghost" id="copyPromptBtn" type="button">نسخ قالب فكرة حلقة</button>
@@ -210,10 +227,10 @@ h1{font-family:Amiri,serif;font-size:50px;line-height:1.15;background:linear-gra
   </section>
 
   <h2 class="sec-t">إيه عالم مولانا؟</h2>
-  <section class="story">مولانا اكتشف إن <b>الدنيا مش مظبوطة</b>، فنزل بنفسه هو وكيارا والجني حكيم يلفّوا مصر حتة حتة. كل حلقة مشكلة حقيقية من الشارع المصري، وحلها بييجي بضحكة وعبرة. <b>كل يوم حكاية.. وكل حكاية فيها عبرة.</b></section>
+  <section class="story">خصم بيصنع المشكلة، و<b>مولانا وكيارا وحكيم</b> بيتصدوا له. قصة بتكمل… وكل حلقة تقفل على تعليق. <b>الحق له أبطاله.</b></section>
 
   
-  <footer class="foot"><img src="assets/logo-dark.png" alt=""><br>عالم مولانا © 2026<br><span dir="ltr">@mawlanaworld</span> على كل المنصات</footer>
+  <footer class="foot"><img src="assets/logo-dark.png" alt=""><br>عالم مولانا © 2027<br><span dir="ltr">@mawlanaworld</span> على كل المنصات</footer>
 </div>
 
 <div class="modal" id="charModal" hidden role="dialog" aria-modal="true">
@@ -237,7 +254,7 @@ const episodes=[
 ];
 const grid=document.getElementById('episodesGrid');
 function renderEps(f='all'){grid.innerHTML=episodes.filter(e=>f==='all'||e.platform===f).map(e=>
- `<a class="ep" href="${e.url}" target="_blank" rel="noopener"><div class="top"><span class="badge">${e.label}</span><span>${e.views}</span></div><div class="emo">${e.emoji}</div><h3>${e.title}</h3><p>${e.desc}</p><div class="go">شاهد الآن ←</div></a>`).join('')}
+ `<a class="ep" href="${e.url}" target="_blank" rel="noopener">${e.img?`<img class="thumb" src="${e.img}" alt="">`:''}<div class="body"><div class="top"><span class="badge">${e.label}</span><span>${e.views}</span></div><h3>${e.title}</h3><p>${e.desc}</p><div class="go">شاهد الآن ←</div></div></a>`).join('')}
 renderEps();
 document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('active'));b.classList.add('active');renderEps(b.dataset.filter)});
 const FALLBACK_CHARS=[{"bio": "مولانا اكتشف إن الدنيا مش مظبوطة، فنزل بنفسه يلف مصر ويصلّح اللي يقدر عليه. بيفتح كل حلقة بالهوك، وبيغلط بثقة، وبيتعلم في الآخر.", "id": "mawlana", "img": "assets/chars/mawlana.jpg", "name": "مولانا", "role": "الراوي وبطل العالم", "say": "كل يوم حكاية.. وكل حكاية فيها عبرة", "traits": ["بيفتح الحكاية", "بيغلط بثقة", "بيتعلم"], "face": "assets/faces/mawlana.jpg"}, {"bio": "كيارا هي اللي بتسأل سؤال الجمهور، وبتلاحظ الغلط قبل الكل، وبتقترح الحل الصح. سريعة البديهة وجريئة وقلبها على الناس.", "id": "kiara", "img": "assets/chars/kiara.jpg", "name": "كيارا", "role": "قلب العالم والعقل الصح", "say": "استنى يا مولانا.. فكّر قبل ما تتحرك", "traits": ["بديهة سريعة", "جريئة", "صاحبة الحل"], "face": "assets/faces/kiara.jpg"}, {"bio": "الجني حكيم بيظهر في نص الحلقة بحل سحري بيبالغ أو بيغلط، فبيقلب الدنيا ضحك وبيخلي الحل الحقيقي يبان.", "id": "genie", "img": "assets/chars/genie.jpg", "name": "الجني حكيم", "role": "الانقلاب الكوميدي", "say": "طلبك عندي.. بس على طريقتي", "traits": ["سحر", "مبالغة", "ضحك"], "face": "assets/faces/genie.jpg"}, {"bio": "ولد طيب القلب ومحب للمغامرة وكرة القدم، فضوله دايماً بيوقعه في أسرار وألغاز غير متوقعة، وهو صاحب أعلى حلقات مشاهدة على يوتيوب.", "id": "ziad", "img": "assets/chars/ziad.jpg", "name": "زياد", "role": "حارس الحارة", "say": "أنا موافق", "traits": ["مغامر", "فضولي", "بطل الألغاز"], "face": "assets/faces/ziad.jpg"}, {"bio": "شخصية هادئة بتظهر في اللحظات المفصلية، كلامه قليل لكن كل جملة منه بتحمل معنى كبير ورسالة.", "id": "hakim", "img": "assets/chars/hakim.jpg", "name": "الحكيم", "role": "صاحب السر والحكمة", "say": "الصبر مفتاح الفرج", "traits": ["هادئ", "حكيم", "لغز السلسلة"], "face": "assets/faces/hakim.jpg"}, {"bio": "المساعد اللي دايماً جنب مولانا في المواقف الصعبة، جدع وقلبه أبيض وبيشيل الشيلة معاه.", "id": "assistant", "img": "assets/chars/assistant.jpg", "name": "المساعد", "role": "سند مولانا", "say": "أنا معاك يا مولانا", "traits": ["جدع", "سند", "قلب أبيض"], "face": "assets/faces/assistant.jpg"}, {"bio": "راجل مصري جدع ابن بلد، يعرف كل شوارع القاهرة واختصاراتها، وبيهزر وهو سايق.", "id": "sayed", "img": "assets/chars/sayed.jpg", "name": "عم سيد", "role": "سواق التاكسي", "say": "الدنيا زحمة بس القلب واسع", "traits": ["جدع", "ابن بلد", "خفيف الدم"], "face": "assets/faces/sayed.jpg"}, {"bio": "مراهق بيجري ورا الترند والمشاهدات، طيب بس مندفع، وبيتعلم الدرس كل حلقة.", "id": "karim", "img": "assets/chars/karim.jpg", "name": "كريم", "role": "البلوجر الصغير", "say": "يا جماعة، لايك وشير", "traits": ["ترند", "مندفع", "طيب"], "face": "assets/faces/karim.jpg"}, {"bio": "ولد شاطر ومجتهد، بيعدي النيل كل يوم عشان المدرسة، وفخور بأصله وحلمه كبير.", "id": "youssef", "img": "assets/chars/youssef.jpg", "name": "يوسف", "role": "الولد الصعيدي", "say": "عاوز أبقى دكتور", "traits": ["مجتهد", "فخور بأصله", "حالم"], "face": "assets/faces/youssef.jpg"}, {"bio": "حكيمة القرية، كلمتها مسموعة، قلبها كبير ولسانها حلو ودعواتها ما بتخلصش.", "id": "zeinab", "img": "assets/chars/zeinab.jpg", "name": "الحاجة زينب", "role": "جدة يوسف وحكيمة القرية", "say": "اللي يصبر ينول يا ولدي", "traits": ["حكيمة", "قلب كبير", "دعوات حلوة"], "face": "assets/faces/zeinab.jpg"}, {"bio": "شاب بيحب الأرض وبيجرب الزراعة الحديثة، متفائل وبيتعلم من كل موسم.", "id": "khaled", "img": "assets/chars/khaled.jpg", "name": "خالد", "role": "الفلاح الشاب", "say": "الأرض بتدي اللي يديها", "traits": ["بيحب الأرض", "متفائل", "مجدد"], "face": "assets/faces/khaled.jpg"}, {"bio": "ست راقية ووحيدة، قلب العمارة، بتحب اللمة وبتفتقد زمن الجيران الحقيقي.", "id": "soad", "img": "assets/chars/soad.jpg", "name": "مدام سعاد", "role": "قلب العمارة", "say": "زمان كان الجار للجار", "traits": ["راقية", "حنونة", "بتحب اللمة"], "face": "assets/faces/soad.jpg"}, {"bio": "يعرف كل حاجة عن السكان، أمين وجدع، والعمارة عنده أمانة في رقبته.", "id": "gomaa", "img": "assets/chars/gomaa.jpg", "name": "عم جمعة", "role": "بواب العمارة", "say": "العمارة دي أمانة في رقبتي", "traits": ["أمين", "جدع", "يعرف الكل"], "face": "assets/faces/gomaa.jpg"}, {"bio": "محامية واثقة وحاسمة، صوت القانون في الفريق، بتشرح الحق ببساطة وبتدافع عنه.", "id": "rahil", "img": "assets/chars/rahil.jpg", "name": "رحيل", "role": "المحامية وصوت الحق", "say": "لا تنحني إلا للحق", "traits": ["واثقة", "حاسمة", "صوت الحق"], "face": "assets/faces/rahil.jpg"}, {"bio": "بطل هادئ، سريع وحاسم وقت الخطر، وإنساني بيطمن الناس في أصعب لحظة.", "id": "ahmed", "img": "assets/chars/ahmed.jpg", "name": "أحمد", "role": "المسعف", "say": "كل ثانية بتفرق", "traits": ["سريع", "حاسم", "إنساني"], "face": "assets/faces/ahmed.jpg"}, {"bio": "راجل مرح صوته عالي وقلبه أبيض، بيجري ورا الرزق وكوميدي بالفطرة.", "id": "hassan", "img": "assets/chars/hassan.jpg", "name": "عم حسن السواق", "role": "سواق الميكروباص", "say": "على جنب يا أسطى", "traits": ["مرح", "قلب أبيض", "كوميدي"], "face": "assets/faces/hassan.jpg"}, {"bio": "ست سوق طيبة لسانها حلو، بتعرف كل الزباين وجدعة مع الغلابة.", "id": "fatma", "img": "assets/chars/fatma.jpg", "name": "الحاجة فاطمة", "role": "بياعة الخضار", "say": "تعالى يا حبيبي، الطماطم حمرا زي قلبك", "traits": ["طيبة", "جدعة", "لسان حلو"], "face": "assets/faces/fatma.jpg"}, {"bio": "مدرّسة صبورة بتحب العيال وبتبسط المعلومة، قدوة لكل تلاميذها.", "id": "nour", "img": "assets/chars/nour.jpg", "name": "أستاذة نور", "role": "المدرّسة", "say": "ركزوا معايا", "traits": ["صبورة", "قدوة", "مبسطة"], "face": "assets/faces/nour.jpg"}, {"bio": "شاب بيجري طول اليوم، تعبان بس بيضحك، وبيشوف المدينة كلها من على الموتوسيكل.", "id": "omar", "img": "assets/chars/omar.jpg", "name": "عمر", "role": "عامل الدليفري", "say": "الأوردر وصل يا باشا", "traits": ["سريع", "بيضحك", "شايف المدينة"], "face": "assets/faces/omar.jpg"}, {"bio": "حكيم النيل، صبور ويعرف المية والسمك والمواسم، وكلامه كله حكم.", "id": "rezq", "img": "assets/chars/rezq.jpg", "name": "عم رزق", "role": "صياد النيل", "say": "النيل بيدي اللي يستنى", "traits": ["صبور", "حكيم النيل", "هادئ"], "face": "assets/faces/rezq.jpg"}, {"bio": "بنت مرحة وفخورة بثقافتها، بتحب النيل والغنا وضحكتها بتنور الحلقة.", "id": "nouba", "img": "assets/chars/nouba.jpg", "name": "نوبة", "role": "البنت النوبية", "say": "النيل بيغني معانا", "traits": ["مرحة", "فخورة بثقافتها", "بتحب الغنا"], "face": "assets/faces/nouba.jpg"}];
@@ -266,13 +283,18 @@ function rs(){cv.width=innerWidth;cv.height=innerHeight;ps=Array.from({length:Ma
 function anim(){cx.clearRect(0,0,cv.width,cv.height);for(const p of ps){p.y-=p.s;if(p.y<-10){p.y=cv.height+10;p.x=Math.random()*cv.width}cx.beginPath();cx.arc(p.x,p.y,p.r,0,7);cx.fillStyle=`rgba(240,196,92,${p.a})`;cx.fill()}requestAnimationFrame(anim)}
 rs();addEventListener('resize',rs);anim();
 
+// عداد الزوار
+(function(){const live=location.hostname==='mawlanaworld.github.io';
+ const slug=live?'mawlanaworld.github.io':'mawlanaworld.github.io/preview';
+ document.getElementById('visitorBadge').src='https://hits.sh/'+slug+'.svg?style=for-the-badge&label=%D8%B2%D9%88%D8%A7%D8%B1&color=b98a2e&labelColor=111827';})();
+
 fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{
   document.querySelectorAll('[data-f]').forEach(el=>{const v=d.followers&&d.followers[el.dataset.f];if(v!=null)el.textContent=v});
   if(d.stats){if(d.stats.views)document.getElementById('statViews').textContent=d.stats.views;if(d.stats.episodes)document.getElementById('statEpisodes').textContent=d.stats.episodes}
  if(d.featured&&d.featured.length){episodes.length=0;d.featured.forEach(x=>episodes.push(x));const act=document.querySelector('.filters button.active');renderEps(act?act.dataset.filter:'all')}
  if(d.latest_episode){document.getElementById('latest-title').textContent=d.latest_episode.title;if(d.latest_episode.links){document.querySelectorAll('[data-lp]').forEach(a=>{const u=d.latest_episode.links[a.dataset.lp];if(u)a.href=u})}}
  if(d.qaada){if(d.qaada.title)document.getElementById('qaada-title').textContent=d.qaada.title;if(d.qaada.status)document.getElementById('qaada-status').textContent=d.qaada.status;if(d.qaada.sub)document.getElementById('qaada-sub').textContent=d.qaada.sub;if(d.qaada.links){document.querySelectorAll('[data-qp]').forEach(a=>{const u=d.qaada.links[a.dataset.qp];if(u)a.href=u})}}
- if(d.ent){if(d.ent.title)document.getElementById('ent-title').textContent=d.ent.title;if(d.ent.status)document.getElementById('ent-status').textContent=d.ent.status;if(d.ent.sub)document.getElementById('ent-sub').textContent=d.ent.sub;if(d.ent.links){document.querySelectorAll('[data-ep]').forEach(a=>{const u=d.ent.links[a.dataset.qp];if(u)a.href=u})}}
+ if(d.entertainment){const ent=d.entertainment;if(ent.title)document.getElementById('ent-title').textContent=ent.title;if(ent.status)document.getElementById('ent-status').textContent=ent.status;if(ent.sub)document.getElementById('ent-sub').textContent=ent.sub;if(ent.links){document.querySelectorAll('[data-ep]').forEach(a=>{const u=ent.links[a.dataset.ep];if(u)a.href=u})}}
 }).catch(()=>{});
 </script>
 </body>
